@@ -15,14 +15,14 @@ The way it works is simply by bridging the gap between Windows named pipes
 Compiling
 =========
 
-    i686-w64-mingw32-gcc -masm=intel main.c -o winediscordipcbridge
+    winegcc main.c -o winediscordipcbridge
 
 Usage (Wine)
 ============
 
-Start the bridge first, wait for it to start listening to the pipe, and
-then launch your program/game. The two programs need to be running under the
-same wineprefix.
+Start the bridge first by doing `wine winediscordipcbridge.exe.so`, wait for it
+to start listening to the pipe, and then launch your program/game. The two
+programs need to be running under the same wineprefix.
 
 Usage (Steam Proton)
 ====================
